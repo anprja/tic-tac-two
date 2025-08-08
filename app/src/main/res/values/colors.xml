@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="button_disabled_dark_text_color">#ABABAB</color>
+    <color name="background_color">#FFEAEF</color>
+    <color name="highlight">#FFE7E4</color>
+    <color name="buttons_color">#ED9BA8</color>
+    <color name="disabled_button">#FFC8D0</color>
+    <color name="cross">#FF1E00</color>
+    <color name="zero">#6935F2</color>
+
+    <color name="background_light">#FFEAEF</color>
+    <color name="text_light">#333333</color>
+    <color name="grid_light">#FFE6E6</color>
+    <color name="button_light">#ED9BA8</color>
+    <color name="big_grid_button_light">#E9ADBC</color>
+
+    <color name="background_dark">#BB697D</color>
+    <color name="text_dark">#FFFFFF</color>
+    <color name="grid_dark">#EC97A4</color>
+    <color name="button_dark">#EC97A4</color>
+    <color name="big_grid_button_dark">#E9ADBC</color>
+</resources>

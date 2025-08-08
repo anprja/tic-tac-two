@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:colorBackground"
+    tools:context=".GameActivity">
+
+    <ImageButton
+        android:id="@+id/buttonBack"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="32dp"
+        android:background="@drawable/rounded_button_background"
+        android:contentDescription="Button back"
+        android:onClick="buttonBack"
+        android:padding="5dp"
+        android:scaleType="centerInside"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.062"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.042"
+        app:srcCompat="@drawable/arrow_back" />
+
+    <TextView
+        android:id="@+id/textViewTurn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="40dp"
+        android:text="It's _ turn"
+        android:textSize="34sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/largeGrid"
+        app:layout_constraintHorizontal_bias="0.145"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.18" />
+
+    <!-- Large Grid -->
+    <androidx.gridlayout.widget.GridLayout
+        android:id="@+id/largeGrid"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:background="@color/big_grid_button_light"
+        app:columnCount="5"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:rowCount="5">
+
+        <Button
+            android:id="@+id/bigButton11"
+            style="@style/buttonPiece"
+            android:layout_width="60dp"
+            android:layout_height="60dp" />
+
+        <Button
+            android:id="@+id/bigButton12"
+            style="@style/buttonPiece"
+            android:layout_width="60dp"
+            android:layout_height="60dp" />
+
+        <Button
+            android:id="@+id/bigButton13"
+            style="@style/buttonPiece"
+            android:layout_width="60dp"
+            android:layout_height="60dp" />
+
+        <Button
+            android:id="@+id/bigButton14"
+            style="@style/buttonPiece"
+            android:layout_width="60dp"
+            android:layout_height="60dp" />
+
+        <Button
+            android:id="@+id/bigButton15"
+            style="@style/buttonPiece"
+            android:layout_width="60dp"
+            android:layout_height="60dp" />
+
+        <Button
+            android:id="@+id/bigButton21"
+            style="@style/buttonPiece"
+            android:layout_width="60dp"
+            android:layout_height="60dp" />
+
+        <Button
+            android:id="@+id/bigButton22"
+            style="@style/buttonPiece"
+            android:layout_width="60dp"
+            android:layout_height="60dp" />
+
+        <Button
+            android:id="@+id/bigButton23"
+            style="@style/buttonPiece"
+            android:layout_width="60dp"
+            android:layout_height="60dp" />
+
+        <Button
+            android:id="@+id/bigButton24"
+            style="@style/buttonPiece"
+            android:layout_width="60dp"
+            android:layout_height="60dp" />
+
+        <Button
+            android:id="@+id/bigButton25"
+            style="@style/buttonPiece"
+            android:layout_width="60dp"
+            android:layout_height="60dp" />
+
+        <Button
+            android:id="@+id/bigButton31"
+            style="@style/buttonPiece"
+            android:layout_width="60dp"
+            android:layout_height="60dp" />
+
+        <Button
+            android:id="@+id/bigButton32"
+            style="@style/buttonPiece"
+            android:layout_width="60dp"
+            android:layout_height="60dp" />
+
+        <Button
+            android:id="@+id/bigButton33"
+            style="@style/buttonPiece"
+            android:layout_width="60dp"
+            android:layout_height="60dp" />
+
+        <Button
+            android:id="@+id/bigButton34"
+            style="@style/buttonPiece"
+            android:layout_width="60dp"
+            android:layout_height="60dp" />
+
+        <Button
+            android:id="@+id/bigButton35"
+            style="@style/buttonPiece"
+            android:layout_width="60dp"
+            android:layout_height="60dp" />
+
+        <Button
+            android:id="@+id/bigButton41"
+            style="@style/buttonPiece"
+            android:layout_width="60dp"
+            android:layout_height="60dp" />
+
+        <Button
+            android:id="@+id/bigButton42"
+            style="@style/buttonPiece"
+            android:layout_width="60dp"
+            android:layout_height="60dp" />
+
+        <Button
+            android:id="@+id/bigButton43"
+            style="@style/buttonPiece"
+            android:layout_width="60dp"
+            android:layout_height="60dp" />
+
+        <Button
+            android:id="@+id/bigButton44"
+            style="@style/buttonPiece"
+            android:layout_width="60dp"
+            android:layout_height="60dp" />
+
+        <Button
+            android:id="@+id/bigButton45"
+            style="@style/buttonPiece"
+            android:layout_width="60dp"
+            android:layout_height="60dp" />
+
+        <Button
+            android:id="@+id/bigButton51"
+            style="@style/buttonPiece"
+            android:layout_width="60dp"
+            android:layout_height="60dp" />
+
+        <Button
+            android:id="@+id/bigButton52"
+            style="@style/buttonPiece"
+            android:layout_width="60dp"
+            android:layout_height="60dp" />
+
+        <Button
+            android:id="@+id/bigButton53"
+            style="@style/buttonPiece"
+            android:layout_width="60dp"
+            android:layout_height="60dp" />
+
+        <Button
+            android:id="@+id/bigButton54"
+            style="@style/buttonPiece"
+            android:layout_width="60dp"
+            android:layout_height="60dp" />
+
+        <Button
+            android:id="@+id/bigButton55"
+            style="@style/buttonPiece"
+            android:layout_width="60dp"
+            android:layout_height="60dp" />
+
+    </androidx.gridlayout.widget.GridLayout>
+
+    <!-- Small Grid (3x3 movable grid) -->
+    <androidx.gridlayout.widget.GridLayout
+        android:id="@+id/smallGrid"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:columnCount="3"
+        app:layout_constraintBottom_toBottomOf="@+id/largeGrid"
+        app:layout_constraintEnd_toEndOf="@+id/largeGrid"
+        app:layout_constraintStart_toStartOf="@id/largeGrid"
+        app:layout_constraintTop_toTopOf="@id/largeGrid"
+        app:rowCount="3">
+
+        <Button
+            android:id="@+id/smallButton11"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:background="@drawable/button_border" />
+
+        <Button
+            android:id="@+id/smallButton12"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:background="@drawable/button_border" />
+
+        <Button
+            android:id="@+id/smallButton13"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:background="@drawable/button_border" />
+
+        <Button
+            android:id="@+id/smallButton21"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:background="@drawable/button_border" />
+
+        <Button
+            android:id="@+id/smallButton22"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:background="@drawable/button_border" />
+
+        <Button
+            android:id="@+id/smallButton23"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:background="@drawable/button_border" />
+
+        <Button
+            android:id="@+id/smallButton31"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:background="@drawable/button_border" />
+
+        <Button
+            android:id="@+id/smallButton32"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:background="@drawable/button_border" />
+
+        <Button
+            android:id="@+id/smallButton33"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:background="@drawable/button_border" />
+
+    </androidx.gridlayout.widget.GridLayout>
+
+    <Button
+        android:id="@+id/buttonMoveGrid"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginEnd="32dp"
+        android:backgroundTint="@color/buttons_color"
+        android:onClick="buttonMoveGridOnClick"
+        android:text="Move grid"
+        android:textSize="20sp"
+        app:cornerRadius="20dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.94"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.905" />
+
+    <Button
+        android:id="@+id/buttonMovePiece"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginStart="32dp"
+        android:layout_marginEnd="16dp"
+        android:backgroundTint="@color/buttons_color"
+        android:onClick="buttonMoveGridOnClick"
+        android:text="Move piece"
+        android:textSize="20sp"
+        app:cornerRadius="20dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.06"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.905" />
+
+    <Button
+        android:id="@+id/buttonSaveGame"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:layout_marginEnd="32dp"
+        android:backgroundTint="@color/buttons_color"
+        android:onClick="saveGameOnClick"
+        android:text="Save game"
+        android:textColor="#FFFFFF"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.94"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.042" />
+
+    <TextView
+        android:id="@+id/textViewStats"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="16dp"
+        android:text="X: 1 O: 2"
+        android:textSize="24sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.893"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.295" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
